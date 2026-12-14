@@ -3,7 +3,7 @@ import CopyButton from './CopyButton.astro';
 interface Props { platform: string; prefix: string }
 const { platform, prefix } = Astro.props;
 const commands = platform === 'macos' ? [
-  { label: 'Install with Homebrew', command: 'brew install --cask dergigi/goop/goop' },
+  { label: 'Install with Homebrew', command: 'brew install --cask dergigi/tap/goop' },
 ] : platform === 'linux' ? [
   { label: 'Arch / Omarchy (x86_64)', command: 'yay -S goop-bin' },
   { label: 'Other Linux desktops', command: 'bash <(curl -fsSL https://goop.dergigi.com/install.sh)' },
